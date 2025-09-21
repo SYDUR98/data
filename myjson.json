@@ -1,0 +1,49 @@
+{
+  "bottles": [
+    {
+      "id": 1,
+      "brand": "Aquafina",
+      "size": "500ml",
+      "color": "Blue",
+      "price": 20,
+      "expiryDate": "2026-01-15",
+      "img": "https://images.unsplash.com/photo-1526403220838-9ef9a74d7b3b"
+    },
+    {
+      "id": 2,
+      "brand": "Kinley",
+      "size": "1L",
+      "color": "Transparent",
+      "price": 35,
+      "expiryDate": "2025-12-30",
+      "img": "https://images.unsplash.com/photo-1526401485004-2fda9f2c2f1c"
+    },
+    {
+      "id": 3,
+      "brand": "Mum",
+      "size": "1.5L",
+      "color": "White",
+      "price": 45,
+      "expiryDate": "2026-05-20",
+      "img": "https://images.unsplash.com/photo-1581502182005-84c4e4f68b2e"
+    },
+    {
+      "id": 4,
+      "brand": "Fresh",
+      "size": "2L",
+      "color": "Green",
+      "price": 60,
+      "expiryDate": "2025-11-10",
+      "img": "https://images.unsplash.com/photo-1603145733142-b8a4f2fa9d63"
+    },
+    {
+      "id": 5,
+      "brand": "Spa",
+      "size": "750ml",
+      "color": "Blue",
+      "price": 40,
+      "expiryDate": "2026-03-05",
+      "img": "https://images.unsplash.com/photo-1622206181389-9d2f4a7a3d5f"
+    }
+  ]
+}
